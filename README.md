@@ -2,15 +2,15 @@
 
 Kim Hutchison
 
-## Mathematical results
+## Mathematical result
 
-This development concerns ordinary subtraction games with finite sets of positive moves. The selected Lean candidate states a fixed-four construction with least outcome periods of quartic order in the largest move and an exact four-term homogeneous rational bracket representation. The minimality claim is that fewer terms do not suffice in the class specified by the theorem.
+We construct a family of ordinary subtraction games indexed by integers $N\ge10$. Each game has a finite set of positive legal moves, and the number of moves is bounded independently of $N$. The losing heap sizes, listed in increasing order, have an explicit representation as a sum of four terms of the form $c\lfloor\alpha n\rfloor$, with rational $c$ and $\alpha$. No sum with fewer than four such terms gives the same sequence at every index $n\ge0$. Four counts the floor terms, not the legal moves.
 
-The result addresses Question 18 of Larsson and Manabe's *Additive Subtraction Games* (Q17 in v1). It does not address the seeded question or claim a theorem for every number of bracket terms.
+If $M$ is the largest legal move and $H$ is the least win/loss period, there are fixed positive constants $c_0,C_0$ such that $c_0M^4\le H\le C_0M^4$ throughout the family. The period holds from heap zero and divides every positive eventual period. This answers Question 18 of Larsson and Manabe for four essential floor terms; it does not assert the same result for every number of terms.
 
-## Proof structure
+## How the proof works
 
-The proof establishes the representation, proves the lower bound on the number of terms, and derives the least-period growth estimate.
+The construction verifies the ordinary game recursion: a heap is losing exactly when no legal move leads to another losing heap. A divisibility argument on the reduced denominators of the slopes excludes representations with three or fewer floor terms. The least-period proof identifies the heap displacement for a shift of the index by the least common multiple of the four reduced slope denominators. It shows that this heap displacement divides every positive eventual period. The denominators are $N,N-1,N-2,N-3$ for $N\ge10$, and the largest legal move is bounded above and below by fixed positive multiples of $N$; the period bounds then give the quartic order.
 
 ## Sources and relation to prior work
 
@@ -31,7 +31,7 @@ The claim is limited to the stated mathematical result, not first Lean formaliza
 
 ## Formalization and verification
 
-The exact module-format Lean sources compiled locally with Lean v4.35.0-rc2. The Challenge and Solution printed the same types for the two selected declarations, and the Solution axiom reports contained only permitted axioms. Comparator and hosted registry verification have not yet run.
+[Challenge.lean](Challenge.lean) states the results; [Solution.lean](Solution.lean) provides their proofs. A local Lean v4.35.0-rc2 build and axiom check passed for the two declarations selected in [comparator.json](comparator.json). Palomar verification has not yet run.
 
 ## Authorship and production
 
@@ -39,4 +39,4 @@ Kim Hutchison selected the problem and scope and directed the work. ChatGPT assi
 
 ## Licence
 
-Apache-2.0 is the selected licence for original files that clear the release rights review. Cited sources and third-party dependencies retain their own terms. See NOTICE.
+The original materials in this repository are licensed under Apache-2.0. Cited works and dependencies retain their own terms. See [NOTICE](NOTICE).
