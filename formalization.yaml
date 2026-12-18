@@ -6,16 +6,16 @@ project:
   responsible_maintainers:
   - Kim Hutchison
   license: Apache-2.0
-  description: 'This development concerns ordinary subtraction games with finite sets
-    of positive moves. The selected Lean candidate states a fixed-four construction
-    with least outcome periods of quartic order in the largest move and an exact four-term
-    homogeneous rational bracket representation. The minimality claim is that fewer
-    terms do not suffice in the class specified by the theorem.
-
-
-    The result addresses Question 18 of Larsson and Manabe''s *Additive Subtraction
-    Games* (Q17 in v1). It does not address the seeded question or claim a theorem
-    for every number of bracket terms.'
+  description: >-
+    We construct a family of ordinary subtraction games indexed by integers N ≥ 10.
+    The number of legal moves is bounded independently of N. The increasing
+    sequence of losing heap sizes is a sum of four terms of the form c⌊αn⌋,
+    where c and α are rational, and no sum with fewer terms of that form
+    represents this sequence at every natural index n. The least win/loss
+    period is of order M⁴, where M is the largest legal move. This period
+    holds from heap zero and divides every positive eventual period. The
+    construction answers Question 18 of Larsson and Manabe for four
+    essential terms.
 sources:
 - title: A four-term bracket family with quartic least outcome periods
   type: original-proof
