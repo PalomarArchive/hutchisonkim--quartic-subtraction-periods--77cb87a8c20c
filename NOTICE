@@ -1,0 +1,9 @@
+# NOTICE
+
+Author and responsible submitter: Kim Hutchison.
+
+ChatGPT assisted with mathematical investigation, proof development, Lean formalization, technical review and documentation.
+
+Urban Larsson and Hikaru Manabe posed Question 18 in Additive Subtraction Games, arXiv:2603.10414v2, Section 7.
+
+Lean and Mathlib contributors are acknowledged. See LICENSE for the terms applicable to the original materials. Cited works and separately obtained dependencies retain their own terms.

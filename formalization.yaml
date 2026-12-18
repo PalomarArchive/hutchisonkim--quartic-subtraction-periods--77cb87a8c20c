@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: A four-term bracket family with quartic least outcome periods
+  authors:
+  - Kim Hutchison
+  responsible_maintainers:
+  - Kim Hutchison
+  license: Apache-2.0
+  description: 'This development concerns ordinary subtraction games with finite sets
+    of positive moves. The selected Lean candidate states a fixed-four construction
+    with least outcome periods of quartic order in the largest move and an exact four-term
+    homogeneous rational bracket representation. The minimality claim is that fewer
+    terms do not suffice in the class specified by the theorem.
+
+
+    The result addresses Question 18 of Larsson and Manabe''s *Additive Subtraction
+    Games* (Q17 in v1). It does not address the seeded question or claim a theorem
+    for every number of bracket terms.'
+sources:
+- title: A four-term bracket family with quartic least outcome periods
+  type: original-proof
+  relationship: other
+  note: >-
+    To the best of the author's knowledge, this is the first public presentation of a
+    solution to Question 18 requiring four essential homogeneous rational bracket terms and
+    attaining a least win/loss period of order M^4 in the largest legal move M. See README
+    for the comparison through December 17, 2026.
+- title: Additive Subtraction Games
+  authors:
+  - Urban Larsson
+  - Hikaru Manabe
+  location: https://arxiv.org/abs/2603.10414v2
+  relationship: background
+  note: Section 7; Question 18.
+  type: paper
+  license: CC-BY-NC-SA-4.0
+- title: Purely Periodic Three-move Subtraction Games
+  authors:
+  - Hikaru Manabe
+  location: https://arxiv.org/abs/2609.05358v2
+  relationship: background
+  type: paper
+  note: >-
+    September 16, 2026, v2. Three-term losing-position bracket representations for covered
+    three-move games.
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: ChatGPT assisted with mathematical arguments, Lean proof development,
+      review and verification materials.
+    framework: ChatGPT
+  notes: Kim Hutchison selected the problem and scope and directed the work. Exact
+    underlying model identifiers were not verified in the available project records.
+acknowledgements: Urban Larsson and Hikaru Manabe for the motivating questions; Lean
+  and Mathlib contributors.
+review:
+  status: self-assessed
+  notes: "The exact module-format sources compiled locally, the selected Challenge and Solution types matched in printed output, and the Solution axiom reports contained only permitted axioms. Comparator and registry verification remain pending."
